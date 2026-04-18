@@ -6237,7 +6237,7 @@ window.addEventListener("load", () => {
     tag.setAttribute("content", value);
   };
 
-  setMeta("og:title", "WWedding Invitation - Samanvitha & Raviteja");
+  setMeta("og:title", "Wedding Invitation - Samanvitha & Raviteja");
   setMeta("og:description", "Come join our wedding celebration!");
   setMeta("og:image", "https://SamanvithawedsRaviteja.vercel.app/1-img.jpg");
 
@@ -6252,25 +6252,24 @@ window.addEventListener("load", () => {
   const replaceText = (node) => {
     if (node.nodeType === 3) { // text node
       node.nodeValue = node.nodeValue
-        .replace(/VISHU/g, 'SAMANVITHA')
-        .replace(/Vishu/g, 'Samanvitha')
-        .replace(/KAVYA/g, 'RAVITEJA')
-        .replace(/Kavya/g, 'Raviteja')
+        .replace(/VISHU/g, 'RAVITEJA')
+        .replace(/Vishu/g, 'Raviteja')
+        .replace(/KAVYA/g, 'SAMANVITHA')
+        .replace(/Kavya/g, 'Samanvitha')
         .replace(/With the heavenly blessings of/g, ' ')
         .replace(/Smt./g, ' ')
         .replace(/& Shri Krishnan Iyer/g, ' ')
         .replace(/Parvathi Ammal/g, '')
-        .replace(/Kamakshi Ammal/g, 'Smt. Maryala Anitha')
-        .replace(/Shri Srinivasan Iyer/g, 'Sri Ashok')
+        .replace(/Kamakshi Ammal/g, 'Smt. Gubba Bramaramba')
+        .replace(/Shri Srinivasan Iyer/g, 'Kishore')
         .replace(/Daughter of/g, '')
         .replace(/Friday, March 12th 2026/g, 'Thursday, 23 April 2026')
         .replace(/Friday, March 17th 2026/g, 'Sunday, 26 April 2026')        
         // .replace(/Rambagh, Jaipur/g, 'Shri Maheshwari Devi Temple, Bengaluru, Karnataka<br>')
         .replace(/Rambagh, Jaipur/g, 'KMR Convention Hall, Gajwel, Siddipet'.replace(/,\s*/g, '\n'))
         .replace(/6pm Onwards/g, '8:06 AM')
-        .replace(/You to join us in the wedding celebrations of/g, 'You to join us in the wedding of our daughter')
+        .replace(/You to join us in the wedding celebrations of/g, 'You to join us in the wedding of our son')
         .replace(/Parvathi & Shri K. Ramaswamy/g, '')
-        .replace(/STAFF/g, 'InPErsona')
         .replace(/28 degrees. 34 degrees/g, '');
     }
   };
@@ -6333,7 +6332,7 @@ setInterval(() => {
   const link = document.querySelector('a[data-framer-name="Section 3"]');
 
   if (link && link.href !== "https://instagram.com/") {
-    link.href = "https://www.instagram.com/samanvitha__235/";
+    link.href = "https://www.instagram.com/_ravi.teja";
   }
 
 }, 1000);
